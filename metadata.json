@@ -1,0 +1,7 @@
+{
+  "name": "6. GEAROX Sports - Premium Branded Caps",
+  "description": "A premium ecommerce store for sports caps with an integrated AI Voice Agent for recommendations and order placement.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
